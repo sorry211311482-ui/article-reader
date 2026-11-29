@@ -1,3 +1,7 @@
 # article-reader
 
-Initial commit so the repository has a default branch.
+article-reader 是一个文章阅读器项目，用于阅读文章。
+
+## 如何运行
+
+目前仓库还处于初始阶段，只有这份 README，没有可以运行的应用代码，暂时无法启动。等应用代码加入后，会在这里补充安装依赖和本地运行的步骤。
